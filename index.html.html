@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Parenting while incarcerated</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#about">ABOUT US</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="coloringforkids.html">COLORING</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="coloringforkids.html">CARDS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="coloringforkids.html">PHOTOS</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="jumbotron text-center">
+  <h1>PARENTING WHILE INCARCERATED</h1>
+  <p>Family is not an important thing. It's everything.</p> 
+</div>
+
+<!-- Carousel -->
+<div id="demo" class="carousel slide" data-ride="carousel">
+  <!-- Indicators -->
+  <ul class="carousel-indicators">
+    <li data-target="#demo" data-slide-to="0" class="active"></li>
+    <li data-target="#demo" data-slide-to="1"></li>
+    <li data-target="#demo" data-slide-to="2"></li>
+  </ul>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/newcard.jpg" alt="Visiting family" class="d-block w-100" style="height: 550px;">
+    </div>
+    <div class="carousel-item">
+      <img src="img/takingpic.jpg" alt="Kids receiving mail" class="d-block w-100" style="height: 550px;">
+    </div>
+    <div class="carousel-item">
+      <img src="img/coloring.jpg" alt="Exchanging coloring sheets" class="d-block w-100" style="height: 550px;">
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <a class="carousel-control-prev" href="#demo" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#demo" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+</div>
+
+<!-- Program Sections -->
+<div class="container my-5">
+  <div class="row">
+    <!-- Coloring -->
+    <div class="col-sm-4">
+      <h3>COLORING WITH KIDS</h3>
+      <p>Pick coloring sheets to send to your kids—one for you and one for them. Then you both color and mail them to each other.</p>
+      <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#coloringModal">
+        FOR KIDS 1+
+      </button>
+    </div>
+
+    <!-- Cards -->
+    <div class="col-sm-4">
+      <h3>CARDS FOR KIDS</h3>
+      <p>Send a personal card for holidays or birthdays. Choose from our selection and brighten your child’s special day.</p>
+      <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#cardsModal">
+        GREAT FOR ALL AGES
+      </button>
+    </div>
+
+    <!-- Photos -->
+    <div class="col-sm-4">
+      <h3>PHOTO EXCHANGE</h3>
+      <p>Exchange photos with your children. Your family sends photos to you, and you send yours (if permitted by your facility).</p>
+      <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#photoModal">
+        FOR FAMILIES & PARENTS
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modals -->
+
+<!-- Coloring Modal -->
+<div class="modal fade" id="coloringModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h4 class="modal-title">Coloring with Kids</h4>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        Choose from dozens of printable coloring pages to share with your child.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Cards Modal -->
+<div class="modal fade" id="cardsModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h4 class="modal-title">Cards for Kids</h4>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        Customize a holiday or birthday card and have it mailed directly to your child.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Photo Modal -->
+<div class="modal fade" id="photoModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h4 class="modal-title">Photo Exchange</h4>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        Stay connected by sharing approved photos with your children and receiving theirs in return.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About Us Section -->
+<div class="container mt-5">
+  <h2 id="about">ABOUT US</h2>
+  <div class="p-5 bg-primary text-white rounded">
+    <h3>Parenting While Incarcerated</h3> 
+    <p>
+      At PWC, we believe in second chances — not just for individuals, but for families. Our mission is to support, strengthen, and reunify families impacted by incarceration, helping them rebuild trust, stability, and connection after separation.
+    </p>
+    <p>
+      A world where incarceration does not mean the end of family, but the beginning of healing and restoration. At PWC, we don’t just focus on reentry — we focus on reunion.
+    </p>
+    <button type="button" class="btn btn-light">DONATE NOW</button>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+  <small>&copy; 2025 Parenting While Incarcerated | All rights reserved.</small>
+</footer>
+
+</body>
+</html>
+
+
+
